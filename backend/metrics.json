@@ -1,0 +1,7 @@
+{
+  "sample_rows": 120000,
+  "n_estimators": 80,
+  "mae": 0.026498059895833335,
+  "r2": 0.5988344981972189,
+  "target": "FloodProbability"
+}

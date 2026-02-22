@@ -1,0 +1,42 @@
+[
+  {
+    "feature": "Urbanization",
+    "importance": 0.048966585009850835
+  },
+  {
+    "feature": "PoliticalFactors",
+    "importance": 0.04879326822243172
+  },
+  {
+    "feature": "DrainageSystems",
+    "importance": 0.04876148811568675
+  },
+  {
+    "feature": "AgriculturalPractices",
+    "importance": 0.04874178038633762
+  },
+  {
+    "feature": "Siltation",
+    "importance": 0.0487384030964196
+  },
+  {
+    "feature": "Deforestation",
+    "importance": 0.04868546373579671
+  },
+  {
+    "feature": "WetlandLoss",
+    "importance": 0.04861523457268224
+  },
+  {
+    "feature": "CoastalVulnerability",
+    "importance": 0.048595226042545875
+  },
+  {
+    "feature": "MonsoonIntensity",
+    "importance": 0.04844108773840646
+  },
+  {
+    "feature": "ClimateChange",
+    "importance": 0.04838921905512212
+  }
+]
